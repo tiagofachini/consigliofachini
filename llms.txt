@@ -1,0 +1,23 @@
+# Consiglio Fachini
+
+> Escritório de Direito Empresarial focado em empresas de tecnologia, startups e fintechs, com base em Joinville (SC) e atendimento em todo o Brasil. Também atende demandas empresariais de empresas de todos os setores.
+
+## Sócios
+
+- Thaís Consiglio: advogada, sócia fundadora. Diretora jurídica de fintechs (Asaas e Klavi). Atua com instituições de pagamento, Open Finance, regulação do Banco Central, jurídico corporativo e estruturação de departamentos jurídicos ("Jurídico Lean"). Site pessoal: https://www.thaisconsiglio.com.br/
+- Tiago Fachini: sócio fundador. Empreendedor de tecnologia jurídica com trajetória na Projuris, incluindo o exit da empresa. Criador do JurisCast e palestrante sobre IA e inovação no Direito. Site pessoal: https://www.tiagofachini.com.br/
+
+## Serviços
+
+- Societário e governança: constituição, acordo de sócios, vesting, stock options, governança.
+- Investimentos, M&A e exit: investimento-anjo, mútuo conversível, rodadas, due diligence, compra e venda de empresas.
+- Fintechs e regulatório do Banco Central: instituições de pagamento, arranjos de pagamento, Open Finance, autorização, PLD/FT.
+- Contratos de tecnologia: SaaS, licenciamento, SLAs, termos de uso, parcerias e integrações.
+- Proteção de dados e LGPD: adequação, contratos de tratamento de dados, políticas de privacidade, incidentes.
+- Jurídico externo: assessoria contínua e estruturação de departamento jurídico enxuto.
+- Demandas empresariais em geral, para empresas de qualquer setor.
+
+## Contato
+
+- E-mail: contato@consigliofachini.com.br
+- Site: https://consigliofachini.com.br/#contato
