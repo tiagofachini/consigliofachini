@@ -25,3 +25,7 @@ DirectoryIndex index.html index.php
 <Files "default.php">
   Require all denied
 </Files>
+
+<Files "README.md">
+  Require all denied
+</Files>
