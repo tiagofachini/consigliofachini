@@ -15,9 +15,11 @@
 <meta property="og:title" content="Consiglio Fachini | Advocacia para Empresas de Tecnologia e Fintechs">
 <meta property="og:description" content="Jurídico para empresas de tecnologia, feito por quem construiu fintech e legaltech por dentro.">
 <meta property="og:url" content="https://consigliofachini.com.br/">
-<meta name="twitter:card" content="summary">
-<link rel="preconnect" href="https://www.thaisconsiglio.com.br">
-<link rel="preconnect" href="https://www.tiagofachini.com.br">
+<meta property="og:image" content="https://consigliofachini.com.br/img/og-consigliofachini.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thaís Consiglio e Tiago Fachini, do Consiglio Fachini">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,6 +31,7 @@
       "url": "https://consigliofachini.com.br/",
       "description": "Escritório de advocacia empresarial especializado em empresas de tecnologia, SaaS e fintechs, com atuação em investimentos, M&A, regulação do Banco Central e contratos de tecnologia. Também atende demandas empresariais de empresas de outros setores.",
       "email": "contato@consigliofachini.com.br",
+      "image": "https://consigliofachini.com.br/img/og-consigliofachini.jpg",
       "areaServed": {"@type": "Country", "name": "Brasil"},
       "address": {"@type": "PostalAddress", "addressLocality": "Joinville", "addressRegion": "SC", "addressCountry": "BR"},
       "knowsAbout": ["Direito Empresarial", "Empresas de tecnologia", "SaaS", "Fintechs", "Instituições de Pagamento", "Regulação do Banco Central", "Venture capital", "Rodadas de investimento", "Fusões e aquisições (M&A)", "Due diligence", "Contratos de tecnologia", "Governança corporativa", "Compliance"],
@@ -49,7 +52,8 @@
       "name": "Thaís Consiglio",
       "alternateName": "Thais Bastian Consiglio",
       "jobTitle": "Advogada e sócia fundadora",
-      "description": "Advogada com mais de 10 anos de experiência em fintechs, regulação financeira e governança corporativa. Foi diretora estatutária de uma das maiores fintechs do Brasil, instituição de pagamento autorizada pelo Banco Central, onde conduziu três operações de M&A e participou de rodadas de investimento Series B e C, incluindo R$ 820 milhões na Series C.",
+      "image": "https://consigliofachini.com.br/img/thais-consiglio-640.webp",
+      "description": "Advogada com mais de 10 anos de experiência em fintechs, regulação financeira e governança corporativa. Foi diretora estatutária de uma das maiores fintechs do Brasil, instituição de pagamento autorizada pelo Banco Central, onde conduziu três operações de M&A e participou das rodadas de investimento Series B e C.",
       "worksFor": {"@id": "https://consigliofachini.com.br/#escritorio"},
       "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "Universidade da Região de Joinville (Univille)"},
@@ -64,6 +68,7 @@
       "@id": "https://consigliofachini.com.br/#tiago",
       "name": "Tiago Fachini",
       "jobTitle": "Estratégia e negócios",
+      "image": "https://consigliofachini.com.br/img/tiago-fachini-640.webp",
       "description": "Mais de 20 anos em tecnologia e negócios digitais. Foi sócio de uma legaltech líder em software SaaS jurídico, vendida a um grande grupo de tecnologia, e participou dos processos de M&A de quatro empresas adquiridas. Bacharelando em Direito.",
       "worksFor": {"@id": "https://consigliofachini.com.br/#escritorio"},
       "knowsAbout": ["SaaS B2B", "Go-to-market", "Growth", "Fusões e aquisições", "Inteligência artificial", "Tecnologia jurídica"]
@@ -84,7 +89,7 @@
         {"@type": "Question", "name": "O escritório atende fintechs e instituições de pagamento?",
          "acceptedAnswer": {"@type": "Answer", "text": "Sim. A sócia fundadora Thaís Consiglio foi diretora estatutária de uma das maiores fintechs do Brasil, instituição de pagamento autorizada pelo Banco Central, responsável por Jurídico, Regulatório, Compliance e Riscos, incluindo a obtenção de autorizações regulatórias."}},
         {"@type": "Question", "name": "Vocês assessoram rodadas de investimento e venda de empresas?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Sim. Assessoramos rodadas de investimento, due diligence, fusões, aquisições e venda de empresas de tecnologia. A equipe já conduziu e participou de operações de M&A e de rodadas Series B e C, incluindo uma Series C de R$ 820 milhões."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "Sim. Assessoramos rodadas de investimento, due diligence, fusões, aquisições e venda de empresas de tecnologia. A equipe já conduziu e participou de operações de M&A e de rodadas de investimento Series B e C."}},
         {"@type": "Question", "name": "Onde fica o escritório?",
          "acceptedAnswer": {"@type": "Answer", "text": "O escritório tem base em Joinville (SC) e atende empresas em todo o Brasil, de forma presencial ou remota."}}
       ]
@@ -177,6 +182,16 @@ footer a{color:#c9d0dc}
 .stats strong{font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--accent);line-height:1.1}
 .stats span{font-size:.9rem;color:#b9c1ce;line-height:1.4}
 @media(max-width:860px){.stats{grid-template-columns:1fr 1fr;gap:28px 20px}}
+.hero-grid{display:grid;grid-template-columns:1fr 400px;gap:56px;align-items:center;position:relative;z-index:1}
+.hero-photo{margin:0;aspect-ratio:4/5;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);outline:1px solid rgba(176,137,79,.45);outline-offset:12px}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-photo{max-width:420px;outline-offset:8px}}
+.intro{display:grid;grid-template-columns:520px 1fr;gap:56px;align-items:center;margin-bottom:96px}
+.intro figure{margin:0;overflow:hidden;aspect-ratio:960/912}
+.intro img{width:100%;height:100%;object-fit:cover}
+.intro-lead{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3;color:var(--ink)}
+.intro p:not(.eyebrow):not(.intro-lead){color:var(--muted)}
+@media(max-width:860px){.intro{grid-template-columns:1fr;gap:28px;margin-bottom:72px}}
 .validation{background:#fff4d6;color:#5c4a14;text-align:center;font-size:.85rem;padding:8px 16px}
 </style>
 </head>
@@ -200,6 +215,8 @@ footer a{color:#c9d0dc}
 <main id="conteudo">
 <section class="hero">
   <div class="wrap">
+   <div class="hero-grid">
+    <div>
     <p class="eyebrow">Advocacia para empresas de tecnologia, SaaS e fintechs</p>
     <h1>O jurídico da sua empresa de tecnologia, feito por quem construiu fintech e legaltech por dentro.</h1>
     <p class="lead">Rodadas de investimento, M&amp;A, regulação do Banco Central e contratos de tecnologia. Atendemos fundadores e executivos que precisam de um jurídico que entende produto, receita recorrente e o ritmo de uma empresa que cresce rápido.</p>
@@ -207,9 +224,14 @@ footer a{color:#c9d0dc}
       <a class="btn btn-primary" href="#contato">Fale com o escritório</a>
       <a class="btn btn-ghost" href="#servicos">Conheça os serviços</a>
     </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="/img/socios-hero-800.webp" srcset="/img/socios-hero-480.webp 480w, /img/socios-hero-800.webp 800w" sizes="(max-width: 860px) 88vw, 420px" width="800" height="1000" alt="Thaís Consiglio e Tiago Fachini, do Consiglio Fachini" fetchpriority="high">
+    </figure>
+   </div>
     <ul class="stats" aria-label="Experiência">
       <li><strong>10+ anos</strong><span>em fintechs, regulação financeira e governança</span></li>
-      <li><strong>R$ 820 mi</strong><span>em uma única rodada Series C, com atuação direta</span></li>
+      <li><strong>R$ 2 bi+</strong><span>em rodadas de investimento e operações de M&amp;A</span></li>
       <li><strong>7 M&amp;As</strong><span>conduzidos ou acompanhados por dentro</span></li>
       <li><strong>20+ anos</strong><span>em tecnologia e negócios digitais</span></li>
     </ul>
@@ -246,18 +268,26 @@ footer a{color:#c9d0dc}
 
 <section id="quem-somos" class="people">
   <div class="wrap">
-    <p class="eyebrow" style="margin-bottom:48px">Quem somos</p>
+    <div class="intro">
+      <figure>
+        <img src="/img/socios-960.webp" srcset="/img/socios-560.webp 560w, /img/socios-960.webp 960w" sizes="(max-width: 860px) 92vw, 520px" width="960" height="912" alt="Thaís Consiglio e Tiago Fachini" loading="lazy" decoding="async">
+      </figure>
+      <div>
+        <p class="eyebrow">Quem somos</p>
+        <p class="intro-lead">Um escritório fundado pela advogada Thaís Consiglio, com Tiago Fachini à frente de estratégia e negócios.</p>
+        <p>Juntos, somam mais de três décadas de experiência em tecnologia e negócios: o jurídico e a diretoria de uma das maiores fintechs do país, e a construção, venda e integração de uma legaltech líder. É essa vivência que trazemos para cada cliente.</p>
+      </div>
+    </div>
 
     <article class="person" id="thais-consiglio">
       <figure>
-        <span class="mono" aria-hidden="true">TC</span>
-        <img src="https://www.thaisconsiglio.com.br/wp-content/uploads/2024/12/thais-consiglio-palestras-682x1024.jpeg" width="682" height="1024" alt="Thaís Consiglio, advogada e sócia fundadora do Consiglio Fachini" loading="lazy" decoding="async" onerror="this.remove()">
+        <img src="/img/thais-consiglio-640.webp" srcset="/img/thais-consiglio-400.webp 400w, /img/thais-consiglio-640.webp 640w" sizes="(max-width: 860px) 320px, 300px" width="640" height="800" alt="Thaís Consiglio, advogada e sócia fundadora do Consiglio Fachini" loading="lazy" decoding="async">
       </figure>
       <div>
         <h2 style="font-size:1.9rem">Thaís Consiglio</h2>
         <p class="role">Advogada · Sócia fundadora</p>
         <p>Mais de 10 anos em fintechs, regulação financeira e governança corporativa. Construiu a carreira dentro de uma das maiores fintechs do país, instituição de pagamento e sociedade de crédito autorizada pelo Banco Central, onde foi de advogada a diretora estatutária. Respondeu por Jurídico, Regulatório, Compliance, Gestão de Riscos, Ouvidoria e Auditoria, com equipes de gerentes e diretores e reporte direto ao Conselho de Administração.</p>
-        <p>Conduziu três operações de M&amp;A e participou diretamente das maiores captações da empresa, as rodadas Series B e C, incluindo R$ 820 milhões na Series C. Liderou due diligences complexas, negociou com investidores nacionais e internacionais e obteve autorizações regulatórias junto ao Banco Central.</p>
+        <p>Conduziu três operações de M&amp;A e participou diretamente das maiores captações da empresa, as rodadas Series B e C. Liderou due diligences complexas, negociou com investidores nacionais e internacionais e obteve autorizações regulatórias junto ao Banco Central.</p>
         <ul class="facts">
           <li>Ex-diretora estatutária de fintech regulada pelo Banco Central</li>
           <li>3 M&amp;As conduzidos e rodadas Series B e C</li>
@@ -271,8 +301,7 @@ footer a{color:#c9d0dc}
 
     <article class="person rev" id="tiago-fachini">
       <figure>
-        <span class="mono" aria-hidden="true">TF</span>
-        <img src="https://www.tiagofachini.com.br/wp-content/uploads/2022/05/Fachini-social-768x768.jpeg" width="768" height="768" alt="Tiago Fachini, estratégia e negócios do Consiglio Fachini" loading="lazy" decoding="async" onerror="this.remove()">
+        <img src="/img/tiago-fachini-640.webp" srcset="/img/tiago-fachini-400.webp 400w, /img/tiago-fachini-640.webp 640w" sizes="(max-width: 860px) 320px, 300px" width="640" height="800" alt="Tiago Fachini, estratégia e negócios do Consiglio Fachini" loading="lazy" decoding="async">
       </figure>
       <div>
         <h2 style="font-size:1.9rem">Tiago Fachini</h2>
@@ -328,7 +357,7 @@ footer a{color:#c9d0dc}
     <h2 id="faq-t">Perguntas frequentes</h2>
     <details><summary>O Consiglio Fachini atende apenas empresas de tecnologia?</summary><p>A especialidade do escritório são empresas de tecnologia, SaaS e fintechs. Também atendemos demandas empresariais de empresas de outros setores.</p></details>
     <details><summary>O escritório atende fintechs e instituições de pagamento?</summary><p>Sim. A sócia fundadora Thaís Consiglio foi diretora estatutária de uma das maiores fintechs do Brasil, instituição de pagamento autorizada pelo Banco Central, responsável por Jurídico, Regulatório, Compliance e Riscos, incluindo a obtenção de autorizações regulatórias.</p></details>
-    <details><summary>Vocês assessoram rodadas de investimento e venda de empresas?</summary><p>Sim. Assessoramos rodadas de investimento, due diligence, fusões, aquisições e venda de empresas de tecnologia. A equipe já conduziu e participou de operações de M&amp;A e de rodadas Series B e C, incluindo uma Series C de R$ 820 milhões.</p></details>
+    <details><summary>Vocês assessoram rodadas de investimento e venda de empresas?</summary><p>Sim. Assessoramos rodadas de investimento, due diligence, fusões, aquisições e venda de empresas de tecnologia. A equipe já conduziu e participou de operações de M&amp;A e de rodadas de investimento Series B e C.</p></details>
     <details><summary>Onde fica o escritório?</summary><p>O escritório tem base em Joinville (SC) e atende empresas em todo o Brasil, de forma presencial ou remota.</p></details>
   </div>
 </section>
