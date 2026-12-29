@@ -3,7 +3,8 @@
 // Nenhuma senha é necessária: o envio usa o servidor de e-mail da própria hospedagem.
 declare(strict_types=1);
 
-const DESTINO = 'contato@consigliofachini.com.br';
+// Destinatários das mensagens do formulário (separados por vírgula).
+const DESTINO = 'tiago@consigliofachini.com.br, thais@consigliofachini.com.br';
 const REMETENTE = 'site@consigliofachini.com.br';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
