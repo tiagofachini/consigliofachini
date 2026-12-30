@@ -4,7 +4,7 @@
 declare(strict_types=1);
 
 // Destinatários das mensagens do formulário (separados por vírgula).
-const DESTINO = 'tiago@consigliofachini.com.br, thais@consigliofachini.com.br';
+const DESTINO = 'contato@consigliofachini.com.br, tiago@consigliofachini.com.br, thais@consigliofachini.com.br';
 const REMETENTE = 'site@consigliofachini.com.br';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
