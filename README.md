@@ -21,4 +21,4 @@ Para publicar o primeiro artigo:
 4. Em `index.html`, descomente `<li><a href="/artigos/">Artigos</a></li>` no menu.
 5. Adicione `/artigos/` e a URL do artigo em `sitemap.xml`, e uma linha em `llms.txt`.
 
-Estilos de todas as páginas ficam em `css/site.css` (ao alterar, troque `?v=2` por um número novo nos `<link>`).
+Estilos de todas as páginas ficam em `css/site.css` (ao alterar, aumente o número em `?v=` nos `<link>` de todas as páginas).
